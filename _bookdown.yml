@@ -1,0 +1,7 @@
+book_filename: "techreport"
+rmd_files: ["index.Rmd",
+            "01_introduction.Rmd",
+            "02_results.Rmd",
+            "03_bibliography.Rmd",
+            "04_appendix.Rmd"]
+delete_merged_file: true
